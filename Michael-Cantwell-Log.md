@@ -1,0 +1,11 @@
+Michael Cantwell Capstone Project Personal Log Fall 2018
+
+9/7 	- Met with the team and determined a time to meet with the professor
+	- Helped Phoebe draft email to contact and meet with Museum client
+
+9/2 	- Received group assignment, emailed group and created a groupme. 
+
+8/30 	- Submitted top 5 picks in the form
+
+8/28 	- Started local work log to use until repo created
+	- None of the start up's interested me so I ranked a top 6 client proposals ahead of time
