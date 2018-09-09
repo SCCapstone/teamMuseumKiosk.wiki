@@ -27,3 +27,12 @@ TBA
 
 **How conflicts will be resolved:**
 TBA
+
+**Client Contact Information:**
+Doug Beermann
+doug.beermann@scmuseum.org
+Director of Operations
+South Carolina State Museum
+301 Gervais St, Columbia, SC 29201
+803-898-4989
+www.scmuseum.org
