@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018
 
+9/9
+- Added contact info to Team Process Guideline 
+
 9/7 
 - Added each milestone as a milestone in repo
 - Added personal log to wiki
