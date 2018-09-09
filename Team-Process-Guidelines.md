@@ -15,9 +15,15 @@
 * The museum would then be able to harvest the email and contact information gathered by the game. 
 
 **Member contact information:**
+
 Phoebe Ngo
 pngo@email.sc.edu
 (803) 569-8430
+
+Michael Cantwell 
+mac9@email.sc.edu
+(843) 714-8131
+
 
 **Meeting times:**
 TBA
