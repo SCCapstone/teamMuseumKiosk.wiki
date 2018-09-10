@@ -28,6 +28,10 @@ Lauren Nix
 lnix@email.sc.edu
 (407) 620-1781
 
+Jacob Cox
+jbc4@email.sc.edu
+(864) 354-8103
+
 **Meeting times:**
 TBA
 
