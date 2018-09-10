@@ -24,6 +24,9 @@ Michael Cantwell
 mac9@email.sc.edu
 (843) 714-8131
 
+Lauren Nix
+lnix@email.sc.edu
+(407) 620-1781
 
 **Meeting times:**
 TBA
