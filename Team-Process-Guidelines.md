@@ -36,7 +36,7 @@ jbc4@email.sc.edu
 TBA
 
 **Roles:**
-TBA
+Team Lead: Phoebe Ngo
 
 **How conflicts will be resolved:**
 TBA
