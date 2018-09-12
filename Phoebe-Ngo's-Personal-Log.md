@@ -1,3 +1,7 @@
+9/12:
+* Followed up with client communication
+* Client was unable to meet with us due to hurricane preparations; asked Dr. Vidal for an extension on Milestone 4
+
 9/9:
 * Started personal log.
 
