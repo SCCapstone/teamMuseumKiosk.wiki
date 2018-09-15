@@ -1,5 +1,11 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018
 
+9/14
+- Got an extension for Milestone 4 because we couldn't meet with our client due to Hurricane Florence
+
+9/13
+- Watched Design lectures
+
 9/9
 - Added contact info to Team Process Guideline 
 
