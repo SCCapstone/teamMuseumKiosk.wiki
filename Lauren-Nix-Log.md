@@ -1,3 +1,8 @@
+September 17, 2018
+* Had first team meeting with Professor Vidal. We discussed Android development and resources, meeting with our client, and the timeline of the semester. 
+* Began researching Android development. 
+
+
 September 13, 2018 
 * Because of the hurricane, we pushed back meeting with our client, Mr. Beermann from the museum until further notice. We also requested an extension on Milestone 4. 
 * Watched class videos and organized planner with upcoming Milestone due dates
