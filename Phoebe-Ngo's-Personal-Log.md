@@ -7,6 +7,9 @@
 * Due to Hurricane Florence, the client was not able to meet with us before Milestone 4
 * Asked Dr. Vidal for an extension on Milestone 4
 
+9/10:
+* Created Google Calendar for team to keep track of Milestone dates
+
 9/9:
 * Started personal log.
 
