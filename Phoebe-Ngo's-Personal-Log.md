@@ -1,6 +1,11 @@
+9/17:
+* Met with Dr. Vidal for our bi-weekly team meeting
+* Started research on Android development
+
 9/12:
-* Followed up with client communication
-* Client was unable to meet with us due to hurricane preparations; asked Dr. Vidal for an extension on Milestone 4
+* Reached out to client again to see his availability to meet. 
+* Due to Hurricane Florence, the client was not able to meet with us before Milestone 4
+* Asked Dr. Vidal for an extension on Milestone 4
 
 9/9:
 * Started personal log.
