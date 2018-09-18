@@ -1,7 +1,7 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018
 
 9/18
-- Met with the team (minus Nick, had to work) to discuss milestone 4 and 5 and meeting with client on Wednesday (tomorrow)
+- Met with the team (minus Nick who had work) to discuss milestone 4 and 5 and meeting with client on Wednesday (tomorrow)
 
 9/17
 - Met with Prof Vidal for the bi-weekly meeting
