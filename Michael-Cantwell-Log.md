@@ -1,6 +1,11 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018
 
+9/19
+- Added drafts of rough designs to wiki for milestone 5
+- Met with Doug Beermann and IT manager at the museum to discuss options and details of the kiosk project, rough designs met with approval, and best methods of contact and correspondence in the future  
+
 9/18
+- Drafted up rough designs of the trivia app plus some alternative screens on paper
 - Met with the team (minus Nick who had work) to discuss milestone 4 and 5 and meeting with client on Wednesday (tomorrow)
 
 9/17
