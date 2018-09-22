@@ -1,10 +1,3 @@
---Test for personas image 
-
-[[https://user-images.githubusercontent.com/22942080/45919863-39c7b400-be6a-11e8-820e-11d78f490f19.jpg|width=200px]]
-
-
-
-
 September 17, 2018
 * Had first team meeting with Professor Vidal. We discussed Android development and resources, meeting with our client, and the timeline of the semester. 
 * Began researching Android development. 
