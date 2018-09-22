@@ -1,3 +1,10 @@
+September 22, 2018
+* Created a persona and started writing the Project Description for Milestone 4.
+
+September 19, 2018
+* Had first meeting with client, Doug Beermann at the South Carolina State Museum. We discussed the project, implementation, and resources. 
+* Added notes from the meeting to our Google Drive.
+
 September 17, 2018
 * Had first team meeting with Professor Vidal. We discussed Android development and resources, meeting with our client, and the timeline of the semester. 
 * Began researching Android development. 
