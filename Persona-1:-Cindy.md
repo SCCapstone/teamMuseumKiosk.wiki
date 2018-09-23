@@ -1,5 +1,5 @@
 ### Persona 1: Cindy
-[[https://user-images.githubusercontent.com/22942080/45919863-39c7b400-be6a-11e8-820e-11d78f490f19.jpg|width=200px]]
+[[https://user-images.githubusercontent.com/22942080/45919863-39c7b400-be6a-11e8-820e-11d78f490f19.jpg]]
 
 Cindy is a 62 year old woman who has recently moved to Columbia, SC. She has 2 grown children and has lived in the South all her life; however, until recently, she lived in Charlotte, NC with her ex-husband. She wanted a new city to explore and make new friends. She works in real estate and does pretty well. She went to university in New England in the late ‘70s. Because Cindy works in real estate, she has to be quite savvy with technology, especially her company’s property portal and her cellphone. She would describe herself as technology efficient. However, due to her age, her eyesight isn’t as strong as it used to be. She wears glasses and uses reading glasses for up close text. 
 
