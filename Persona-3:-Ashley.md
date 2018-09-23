@@ -4,3 +4,4 @@ When she walks in, she notices the trivia kiosk. She tells the kids that at the 
 
 Goals:
 Ashley wants her kids to be more engaged with the South Carolina history they are learning.
+
