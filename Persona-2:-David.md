@@ -1,4 +1,4 @@
-![](https://st2.depositphotos.com/1722232/11488/i/950/depositphotos_114883682-stock-photo-boy-showing-thumbs-up.jpg)
+![](https://user-images.githubusercontent.com/22942073/45930206-f2552c80-bf2a-11e8-8a9d-6f4b3f26af62.jpg)
 
 David is a 12-year old boy who has grown up in Irmo, South Carolina his whole life. He goes to Dutch Fork Middle School and lives with both of his parents and a younger sister, Elizabeth, who is ten years old. His dad, Jeremy, works at Blue Cross Blue Shield, and his mom, Catherine, is a stay-at-home mother for him and his sister. When David is not relentlessly pestering his sister, David and Elizabeth get along quite well.
 
