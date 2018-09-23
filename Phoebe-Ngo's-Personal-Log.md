@@ -2,7 +2,7 @@
 * Wrote up the second persona for Milestone 4
 
 9/19:
-* Met with client
+* Met with Doug Beerman, our client, and the IT manager of the museum
 * Discussed hardware choices, content choices, use of the app within the museum, and steps moving forward on how to contact the client and when things are due
 
 9/17:
