@@ -1,1 +1,1 @@
-9/7 had team meeting, set meeting times.
+ 
