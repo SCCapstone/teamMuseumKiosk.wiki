@@ -6,13 +6,8 @@ The project consists of developing a trivia application to be used in a kiosk at
 ### Client information:
 
 Client: Doug Beermann
-
 Title: Director of Operations
-
 Company: South Carolina State Museum
-
 Email: doug.beermann@scmuseum.org
-
 Phone: 803-898-4989
-
 Website: http://scmuseum.org/
