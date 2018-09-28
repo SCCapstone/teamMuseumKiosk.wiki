@@ -1,5 +1,12 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018
 
+9/28 
+- Revisited detailed design on mockflow, figured out how to share with team members, continued editing dormant and info collection pages
+- Met with Jacob and Nick and started to flesh out the design on mockflow.com, had to leave for class after a creating dormant and info collection pages
+
+9/27
+- Emailed client for preferences on color schemes and to give him a layout of our class milestones so he can know our general schedule, his response said to follow colors on the museum website and if they have more ideas later they will let us know
+
 9/23
 - Cleaned up and consolidated Project Description wiki into one paragraph that includes the goals and the target platform of the project for Milestone 4
 
