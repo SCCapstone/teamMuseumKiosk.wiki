@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018
 
+9/30
+- Created detailed designs of game over and admin screens, annotated all of the screens and popups with relevant information and how the pages link, then uploaded to Design wiki page for milestone 6
+
 9/28 
 - Revisited detailed design on mockflow, figured out how to share with team members, continued editing dormant and info collection pages
 - Met with Jacob and Nick and started to flesh out the design on mockflow.com, had to leave for class after a creating dormant and info collection pages
