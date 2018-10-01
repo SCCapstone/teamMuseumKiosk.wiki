@@ -6,3 +6,9 @@ Start Screen
 
 Question Screen
 ![Question Screen](https://i.imgur.com/w1rWBcj.png)
+
+Game Over Screen
+![Game Over Screen](https://i.imgur.com/RLL70Yk.png)
+
+Admin Screen
+![Admin Screen](https://i.imgur.com/m9UDmhi.png)
