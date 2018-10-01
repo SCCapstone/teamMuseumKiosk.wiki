@@ -1,3 +1,6 @@
+9/26-9/29
+* Was in Houston, TX for Grace Hopper Celebration; did nothing for milestone.
+
 9/23:
 * Wrote up the second persona for Milestone 4
 
