@@ -11,4 +11,4 @@ Game Over Screen
 ![Game Over Screen](https://i.imgur.com/RLL70Yk.png)
 
 Admin Screen
-![Admin Screen](https://i.imgur.com/m9UDmhi.png)
+![Admin Screen](https://i.imgur.com/wOdA9GZ.png)
