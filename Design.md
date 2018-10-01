@@ -5,7 +5,7 @@ Start Screen
 ![Start Screen](https://i.imgur.com/DJIissy.png)
 
 Question Screen
-![Question Screen](https://i.imgur.com/w1rWBcj.png)
+![Question Screen](https://i.imgur.com/sVhb5xn.png)
 
 Game Over Screen
 ![Game Over Screen](https://i.imgur.com/RLL70Yk.png)
