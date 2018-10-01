@@ -1,11 +1,29 @@
+### Oct 1, 2018
+Did not attend:
+- Jacob Cox [@jcox94](https://github.com/jcox94)
+- Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
+
+Met with client. 
+
+Maybe, will be building a native windows app, Visual Studio, C#. Team does not have a MS surface.
+
+Need to make a decision on Android vs MS, ASAP 🔥 because you need to start learning your platform.
+
+Show client your detailed design. 
+
+Will need to have more features for the final Requirements: photos, videos, animations, different types of questions.
+
+For next meeting:
+- Choose, and learn platform.
+- get feedback on Design from client, sound?
+
+
 ### Sep 17, 2018
 USC optional day
 
 Have not met with client.
 
 This will be an Android app.  Checkout [Google Developers Training](https://developers.google.com/training/android/)
-
-
 
 For next meeting:
 - Meet with client
