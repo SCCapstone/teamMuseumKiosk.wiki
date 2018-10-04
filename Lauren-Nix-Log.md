@@ -1,3 +1,6 @@
+October 3, 2018
+* Met with team to discuss Milestones 3 and 7 (Research and Requirements). We decided to implement a windows desktop app, to use Java and Java FX, and went over a rough draft of the requirements for our application. 
+
 September 22, 2018
 * Created a persona and started writing the Project Description for Milestone 4.
 
