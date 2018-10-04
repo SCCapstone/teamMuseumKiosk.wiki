@@ -12,8 +12,8 @@
 12. Client can use kiosk for other displays
 
 Checklist for grading: 
-- [ ] Create Requirements page
-- [ ] All features are numbered
+- [x] Create Requirements page
+- [x] All features are numbered
 - [ ] All the major features required by the client are covered in the list.
 - [ ] The order roughly matches the preferences of the client, or features have been otherwise marked to reflect preferences.
 - [ ] Features are described in enough detail so as to be unambiguous.
