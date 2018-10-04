@@ -1,5 +1,9 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018
 
+10/3
+- Met with team, decided on using windows platform and Java language
+- Hashed out requirements needed for requirements milestone
+
 9/30
 - Created detailed designs of game over and admin screens, annotated all of the screens and popups with relevant information and how the pages link, then uploaded to Design wiki page for milestone 6
 
