@@ -1,4 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018
+[Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
+
+10/6
+- Created personal repo for milestone 3, linked to work log
 
 10/3
 - Met with team, decided on using windows platform and Java language
