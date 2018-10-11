@@ -1,3 +1,6 @@
+October 11, 2018
+* Further worked on Milestone 3 to create sample Windows application. 
+
 October 3, 2018
 * Met with team to discuss Milestones 3 and 7 (Research and Requirements). We decided to implement a windows desktop app, to use Java and Java FX, and went over a rough draft of the requirements for our application. 
 
