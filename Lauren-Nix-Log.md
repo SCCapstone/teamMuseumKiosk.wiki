@@ -1,3 +1,10 @@
+October 14, 2018
+* Finished application for Milestone 3
+* Worked on requirements for Milestone 7
+
+October 12, 2018
+* Worked on Milestone 3 application
+
 October 11, 2018
 * Further worked on Milestone 3 to create sample Windows application. 
 
