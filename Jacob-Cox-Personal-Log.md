@@ -1,3 +1,12 @@
+10/10
+* Started work on sample project
+
+10/07
+* Worked through this tutorial for JavaFx: https://docs.oracle.com/javafx/2/get_started/jfxpub-get_started.htm
+
+10/03
+* After discussing with the team, we decided to switch from an Android app to a Windows application, using JavaFx.
+
 9/23
 * Posted Persona 3 on the wiki
 
