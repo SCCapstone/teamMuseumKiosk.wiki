@@ -1,6 +1,6 @@
 [Detailed Design](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design)
 
-1. System has basic GUI of start screen, initials/email screen, quiz format screens, idle screen, end screen. Each implemented by JavaFX. 
+1. System has basic GUI of start screen(1.1), initials/email screen(1.2), quiz format screens(1.3), idle screen(1.4), end screen(1.5), admin screen(1.6). Each implemented by JavaFX. 
 2. User is required to enter initials and email to start the game. Failure to enter credentials will result in user unable to play the game. This will be implemented using a JavaFX interface and Java for logic. 
 3. Client (SC State Museum) can harvest users' emails through the system. Implemented through Java. 
 4. User can complete a game in a timely manner. Game will end if user misses a number of questions, rather than playing through every question available. 
