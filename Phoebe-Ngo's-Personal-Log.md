@@ -1,8 +1,11 @@
-10/7-10/14
+10/7-10/14:
 * Worked on Java app to showcase Java and JavaFX capabilities
 * [Personal repository link](https://github.com/SCCapstone/m3-phoebeanh)
 
-9/26-9/29
+10/3:
+* Decided as a team to use Java application on Windows hardware for our project
+
+9/26-9/29:
 * Was in Houston, TX for Grace Hopper Celebration; did nothing for milestone.
 
 9/23:
