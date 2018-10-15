@@ -1,6 +1,6 @@
 10/7-10/14:
 * Worked on Java app to showcase Java and JavaFX capabilities
-* [Personal repository link](https://github.com/SCCapstone/m3-phoebeanh)
+* [Personal Project](https://github.com/SCCapstone/m3-phoebeanh)
 
 10/3:
 * Decided as a team to use Java application on Windows hardware for our project
