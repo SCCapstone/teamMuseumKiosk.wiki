@@ -16,9 +16,9 @@
 6. Client can preload questions and advertisements into the system.
 7. System can run offline at all times or majority of the time. 
 8. System can order questions based on difficulty.
-9. System can show high scores for the day, week, etc. Implemented with JavaFX
+9. System can show high scores for the day, week, etc. which will be implemented with JavaFX.
 10. System can update high scores accordingly.
 11. Application looks good on large monitor. Carefully designed and implemented using JavaFX. 
-12. Audio, image, and video capability for questions. Implemented with JavaFX
+12. Audio, image, and video capability for questions which will be implemented with JavaFX.
 13. Client can use kiosk for other displays, meaning easy take down of application and start up afterwards.
 
