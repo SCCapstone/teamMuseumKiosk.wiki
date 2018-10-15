@@ -1,3 +1,17 @@
+### Oct 15, 2018
+Did not attend:
+- Phoebe Ngo [@phoebeanh](https://github.com/phoebeanh)
+
+Will be building a desktop app with javaFX. intellij. Will be running on some machine connected to a big monitor.
+
+App is using the mouse API. Windows translates touches to mouse x,y.
+
+Send Design to client. Get feedback.
+
+For next meeting:
+- Send Design and Requirements to client. Get feedback.
+- Start coding
+
 ### Oct 1, 2018
 Did not attend:
 - Jacob Cox [@jcox94](https://github.com/jcox94)
