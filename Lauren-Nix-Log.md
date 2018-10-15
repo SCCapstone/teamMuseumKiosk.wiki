@@ -1,6 +1,10 @@
+[Personal Project](https://github.com/SCCapstone/m3-lcarrnix) for Milestone 3: Research. 
+
 October 14, 2018
-* Finished application for Milestone 3
+* Finished application for Milestone 3 - The Office Trivia Game 
 * Worked on requirements for Milestone 7
+* Added detail to requirements wiki page and created issues for Proof of Concept milestone. 
+
 
 October 12, 2018
 * Worked on Milestone 3 application
