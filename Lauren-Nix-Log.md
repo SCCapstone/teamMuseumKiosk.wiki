@@ -1,5 +1,13 @@
 [Personal Project](https://github.com/SCCapstone/m3-lcarrnix) for Milestone 3: Research. 
 
+October 16, 2018
+* Showed Personal Project to 490 TA for approval. 
+
+October 15, 2018
+* Met as group with Dr. Vidal for bi-weekly meeting.
+* Discussed requirements, proof-of-concept milestone, and implementation of our project.
+* Also discussed adding features for complexity
+
 October 14, 2018
 * Finished application for Milestone 3 - The Office Trivia Game 
 * Worked on requirements for Milestone 7
