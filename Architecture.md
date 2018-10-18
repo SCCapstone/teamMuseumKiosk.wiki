@@ -1,15 +1,15 @@
-Models:  
+### Models:  
 
 
 
-Views:  
+### Views:  
 
 AdSelection View  
 This view is in a popup from the [Admin Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#admin). In this view the user is able to see which advertisements they have in the program and which will be displayed in during the game in the Ad view.  
 ![adSelection](https://i.imgur.com/mH0HLmI.png)  
 
 Ad View  
-This view is the advertisement space that will on the [Dormant Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#dormant) and [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover). Advertisements will cycle automatically like a slideshow based on those selected in the AdSelection view.  
+This view is the advertisement space that will on the [Dormant Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#dormant) and [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover). Advertisements will cycle automatically like a slideshow based on those selected in the AdSelection view. This is of course only one of the sample advertisements.   
 ![ad](https://i.imgur.com/uT9rdXZ.png)  
 
 Admin View  
