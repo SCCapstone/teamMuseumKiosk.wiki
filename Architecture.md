@@ -15,3 +15,11 @@ This view is the entirety of the [Admin Screen](https://github.com/SCCapstone/te
 Highscore View  
 This view is the current highscores of either the day,week, or month. This view is present on the [Dormant Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#dormant), [Start Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#start), and [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover).  
 ![highscore](https://i.imgur.com/oUOGmJT.png)  
+
+Information View  
+This view is where the information gathering of the app takes place. Users enter their initials and email address before starting the game. This is only on the [Start Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#start).  
+![info](https://i.imgur.com/bgp0Brm.png)  
+
+Login View
+This view is where the client can authenticate to access the Admin Screen, this is in a popup accessed from the [Start Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#start). 
+![login](https://i.imgur.com/QpKn44g.png)  
