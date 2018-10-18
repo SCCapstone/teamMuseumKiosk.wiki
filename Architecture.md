@@ -5,5 +5,13 @@ This view is in a popup from the [Admin Screen](https://github.com/SCCapstone/te
 ![adSelection](https://i.imgur.com/mH0HLmI.png)  
 
 Ad View  
-This view is the advertisement space that will on the [Dormant Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#dormant) and [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover). Advertisements will cycle automatically like a slideshow based on those selected in the AdSelection view. 
-![ad](https://i.imgur.com/uT9rdXZ.png)
+This view is the advertisement space that will on the [Dormant Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#dormant) and [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover). Advertisements will cycle automatically like a slideshow based on those selected in the AdSelection view.  
+![ad](https://i.imgur.com/uT9rdXZ.png)  
+
+Admin View  
+This view is the entirety of the [Admin Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#admin). It contains all of the options the client will use to update and maintain the app.  
+![admin](https://i.imgur.com/OTek9xF.png)  
+
+Highscore View  
+This view is the current highscores of either the day,week, or month. This view is present on the [Dormant Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#dormant), [Start Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#start), and [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover).  
+![highscore](https://i.imgur.com/oUOGmJT.png)  
