@@ -21,5 +21,14 @@ This view is where the information gathering of the app takes place. Users enter
 ![info](https://i.imgur.com/bgp0Brm.png)  
 
 Login View
-This view is where the client can authenticate to access the Admin Screen, this is in a popup accessed from the [Start Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#start). 
+This view is where the client can authenticate to access the Admin Screen, this is in a popup accessed from the [Start Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#start).  
 ![login](https://i.imgur.com/QpKn44g.png)  
+
+Question View  
+This view is the primary view the app's users will see, where their questions will be displayed and they answer them. This will over course only be on the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question).  
+![question](https://i.imgur.com/5CB4aTE.png)  
+
+RightWrong View  
+This view is in the popup that appears after a user answers a question and will display either that they were correct or wrong. The view originates from the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question).  
+![rightwrong](https://i.imgur.com/xXK4uyp.png)  
+
