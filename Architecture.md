@@ -1,6 +1,5 @@
 ## Models:  
-
-![](https://user-images.githubusercontent.com/22942073/47187419-06aa0080-d302-11e8-995f-a0f09b9af1ac.png)
+https://user-images.githubusercontent.com/22942073/47187728-4a513a00-d303-11e8-9931-2ef144415180.png
 
 ## Views:  
 
