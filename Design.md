@@ -10,5 +10,5 @@ Question Screen
 Game Over Screen
 ![Game Over Screen](https://i.imgur.com/RLL70Yk.png)
 
-Admin Screen
+<a name="Admin Screen"></a>
 ![Admin Screen](https://i.imgur.com/wOdA9GZ.png)
