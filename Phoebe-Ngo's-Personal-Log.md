@@ -1,3 +1,6 @@
+10/18:
+* Worked on UML diagrams for architecture of project
+
 10/7-10/14:
 * Worked on Java app to showcase Java and JavaFX capabilities
 * [Personal Project](https://github.com/SCCapstone/m3-phoebeanh)
