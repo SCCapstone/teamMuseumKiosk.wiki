@@ -32,3 +32,10 @@ RightWrong View
 This view is in the popup that appears after a user answers a question and will display either that they were correct or wrong. The view originates from the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question).  
 ![rightwrong](https://i.imgur.com/xXK4uyp.png)  
 
+Score View  
+This view displays a user's final score once they have gotten a certain number of questions wrong or answered the max allowed. This view is in the [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover).  
+![score](https://i.imgur.com/6Gce7i5.png)  
+
+Stats View  
+This view is what shows the user their current score and strike count during their game. It is present in the top corner of the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question).  
+![stats](https://i.imgur.com/WcDzDnG.png)  
