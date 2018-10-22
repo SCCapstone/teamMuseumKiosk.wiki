@@ -19,7 +19,7 @@
 9. System can show high scores for the day, week, etc. which will be implemented with JavaFX.
 10. System can update high scores according to whatever the current top 10 high scores are. The client can decide whether to show the top daily weekly or monthly scores through the admin menu.
 11. Application can be rescaled to a large monitor with touchscreen capabilities. Carefully designed and implemented using JavaFX. 
-12. Audio, image, and video capability for questions and advertisements which will be implemented with JavaFX.
+12. Audio, image, and video capability for questions which will be implemented with JavaFX.
 13. Client can use kiosk for other displays, meaning easy take down of application and start up afterwards.
 14. Application can allow client to edit question within the application and update the question object accordingly.
 
