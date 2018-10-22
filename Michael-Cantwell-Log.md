@@ -2,6 +2,12 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+10/22
+- GitHub returned and some edits made yesterday reappeared, others did not so I re-edited them back
+
+10/21
+- Clarified answers in Requirements and Architecture wiki's, GitHub was down and edits did not stick
+
 10/17
 - Added all of the views to Architecture wiki
 
