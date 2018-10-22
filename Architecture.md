@@ -1,6 +1,6 @@
 ## Models:  
 ![](https://user-images.githubusercontent.com/22942073/47187728-4a513a00-d303-11e8-9931-2ef144415180.png)
-
+The only data that we want to keep between sessions is questions, ads and high scores. All of which have their own files which the application would load from upon start each time. Thus, the data would be stored in memory.
 
 ## Views:  
 
