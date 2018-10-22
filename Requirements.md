@@ -23,3 +23,4 @@
 13. Client can use kiosk for other displays, meaning easy take down of application and start up afterwards.
 14. Application can allow client to edit question within the application and update the question object accordingly.
 
+Approved.
