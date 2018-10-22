@@ -1,3 +1,5 @@
+10/14 researched and made a simple program using javafx
+ 
 10/3 meet with team and decided on which platform to use
 
 9/30 worked on the design more
