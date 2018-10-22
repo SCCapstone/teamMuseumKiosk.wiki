@@ -2,6 +2,9 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+10/17
+- Added all of the views to Architecture wiki
+
 10/12 - 10/14
 - Added and updated Milestone 3 program to personal repo 
 
