@@ -17,9 +17,9 @@
 7. System will run offline, ie. not connected to the internet. 
 8. System can order questions based on difficulty. The system will do this by assigning a difficulty to each question, predetermined by the client's standards, when uploading the questions to the application. When loading the questions to the quiz screen, the quiz will select a random sample of questions with varying levels of difficulty based upon this recorded value that is associated with each question.
 9. System can show high scores for the day, week, etc. which will be implemented with JavaFX.
-10. System can update high scores according to whatever the current top 10 high scores are. The client can decide whether to show the top daily weekly or monthly scores through the admin menu.
+10. System can update high scores according to whatever the current top 10 high scores are. The client can decide whether to show the top daily, weekly, or monthly scores through the admin menu.
 11. Application can be rescaled to a large monitor with touchscreen capabilities. Carefully designed and implemented using JavaFX. 
-12. Audio, image, and video capability for questions which will be implemented with JavaFX.
+12. Audio, image, and video capability for questions and advertisements which will be implemented with JavaFX.
 13. Client can use kiosk for other displays, meaning easy take down of application and start up afterwards.
 14. Application can allow client to edit question within the application and update the question object accordingly.
 
