@@ -1,4 +1,7 @@
-https://github.com/SCCapstone/m3-jcox94
+Personal repo: https://github.com/SCCapstone/m3-jcox94
+
+10/14
+* Completed personal project
 
 10/10
 * Started work on sample project
