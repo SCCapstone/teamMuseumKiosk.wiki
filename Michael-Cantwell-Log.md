@@ -2,6 +2,9 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+10/23
+- Created readme for repo
+
 10/22
 - Added further clarification to Requirements as requested
 - GitHub returned and some edits made yesterday reappeared, others did not so I re-edited them back
