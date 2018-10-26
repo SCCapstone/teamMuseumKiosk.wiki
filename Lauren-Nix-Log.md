@@ -1,7 +1,12 @@
-[Personal Project](https://github.com/SCCapstone/m3-lcarrnix) for Milestone 3: Research. 
+October 26, 2018
+* Met with some members of the team to discuss Milestone 9 and our meeting with the client. 
+* Met with client at the State Museum to discuss: 
+
 
 October 16, 2018
 * Showed Personal Project to 490 TA for approval. 
+* [Personal Project](https://github.com/SCCapstone/m3-lcarrnix) for Milestone 3: Research. 
+
 
 October 15, 2018
 * Met as group with Dr. Vidal for bi-weekly meeting.
