@@ -1,5 +1,5 @@
 October 28, 2018
-* Completed my part for Milestone 9 in Github.
+* Completed Milestone 9: Pulled repo, pushed commits, and resolved merge conflict. 
 
 October 26, 2018
 * Met with some members of the team to discuss Milestone 9 and our meeting with the client. 
