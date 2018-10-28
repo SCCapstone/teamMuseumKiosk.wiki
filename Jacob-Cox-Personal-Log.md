@@ -1,3 +1,6 @@
+10/26
+* Met with clients at the State Museum to go over detailed designs and requirements
+
 Personal repo: https://github.com/SCCapstone/m3-jcox94
 
 10/14
