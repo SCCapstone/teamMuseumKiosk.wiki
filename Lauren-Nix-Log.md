@@ -1,6 +1,9 @@
+October 28, 2018
+* Completed my part for Milestone 9 in Github.
+
 October 26, 2018
 * Met with some members of the team to discuss Milestone 9 and our meeting with the client. 
-* Met with client at the State Museum to discuss: 
+* Met with client at the State Museum to discuss the application's design and layout. They had great feedback and will provide us with the museum's Marketing Style Guide. 
 
 
 October 16, 2018
