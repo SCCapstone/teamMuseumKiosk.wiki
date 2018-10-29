@@ -2,7 +2,7 @@
 
 Chose style guide.
 
-Met with client. Showed them the design. The client liked the design, will be sending colors #36.
+Met with client. Showed them the design. The client liked the design, will be sending colors [#36](../issues/36) .
 
 POC issues approved. I assume these include video, images, and audio in some form:
 
