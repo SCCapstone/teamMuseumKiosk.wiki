@@ -1,3 +1,15 @@
+### Oct 29, 2018
+
+Chose style guide.
+
+Met with client. Showed them the design. The client liked the design, will be sending colors #36.
+
+POC issues approved.
+
+For next meeting:
+- start coding
+- demo
+
 ### Oct 15, 2018
 Did not attend:
 - Phoebe Ngo [@phoebeanh](https://github.com/phoebeanh)
