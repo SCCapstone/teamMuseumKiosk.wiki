@@ -2,6 +2,9 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+10/29
+- Bi-weekly meeting with Prof Vidal
+
 10/25
 - Edited README on web GitHub and on laptop to create merge conflict, then attempted to merge everything, resolved conflict
 - Branched off of master, added sample code to run for M9
