@@ -6,6 +6,20 @@ Met with client. Showed them the design. The client liked the design, will be se
 
 POC issues approved.
 
+[#38 Display one picture question](../issues/38)  
+[#25 Design and implement admin screen](../issues/25)  
+[#24 Design and implement end screen](../issues/24)  
+[#23 Design and implement idle screen](../issues/23)  
+[#22 Design and implement trivia screen](../issues/22)  
+[#21 Design and implement enter initials/email screen](../issues/21)  
+[#20 Design and implement start screen](../issues/20)  
+[#19 System runs offline](../issues/19)  
+[#18 Client can preload questions and advertisements into the system.](../issues/18)  
+[#17 System can display advertisements uploaded by client](../issues/17)  
+[#16 User can complete a game](../issues/16)  
+[#15 Client can collect emails from the system. ](../issues/15)  
+[#14 User is required to enter initials and email to start game](../issues/14)  
+
 For next meeting:
 - start coding
 - demo
