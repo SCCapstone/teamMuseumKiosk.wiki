@@ -4,7 +4,7 @@ Chose style guide.
 
 Met with client. Showed them the design. The client liked the design, will be sending colors #36.
 
-POC issues approved.
+POC issues approved. I assume these include video, images, and audio in some form:
 
 [#38 Display one picture question](../issues/38)  
 [#25 Design and implement admin screen](../issues/25)  
