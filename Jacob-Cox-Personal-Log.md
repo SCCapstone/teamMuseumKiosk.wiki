@@ -1,3 +1,6 @@
+10/28
+* Completed milestone 9
+
 10/26
 * Met with clients at the State Museum to go over detailed designs and requirements
 
