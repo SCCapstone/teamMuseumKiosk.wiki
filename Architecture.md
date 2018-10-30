@@ -17,7 +17,7 @@ This view is the entirety of the [Admin Screen](https://github.com/SCCapstone/te
 ![admin](https://i.imgur.com/OTek9xF.png)  
 
 ### Highscore View  
-This view is the current highscores of either the day,week, or month. This view is present on the [Dormant Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#dormant), [Start Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#start), and [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover).  
+This view is the current highscores of the day,week, and month each rotating through. This view is present on the [Dormant Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#dormant), [Start Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#start), and [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover).  
 ![highscore](https://i.imgur.com/oUOGmJT.png)  
 
 ### Information View  
