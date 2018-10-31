@@ -1,5 +1,5 @@
 ## Models:  
-![](https://user-images.githubusercontent.com/22942073/47187728-4a513a00-d303-11e8-9931-2ef144415180.png)
+![](https://user-images.githubusercontent.com/22942073/47187728-4a513a00-d303-11e8-9931-2ef144415180.png)  
 The only data that we want to keep between sessions is questions, ads and users (initials, high score, and email address). All of which have their own files which the application would load from upon start each time. Thus, the data would be stored in memory.
 
 ## Views:  
@@ -41,5 +41,5 @@ This view displays a user's final score once they have gotten a certain number o
 ![score](https://i.imgur.com/6Gce7i5.png)  
 
 ### Stats View  
-This view is what shows the user their current score and strike count during their game. It is present in the top corner of the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question).  
-![stats](https://i.imgur.com/WcDzDnG.png)  
+This view is what shows the user their current score and strike count during their game. It is present in the top corner of the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question). The red X may be replaced with a shark fin or other museum themed icon.  
+![stats](https://i.imgur.com/AWtYa7s.png)  
