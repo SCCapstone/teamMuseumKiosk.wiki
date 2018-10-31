@@ -29,15 +29,15 @@ This view is where the client can authenticate to access the Admin Screen, this 
 ![login](https://i.imgur.com/QpKn44g.png)  
 
 ### Question View  
-This view is the primary view the app's users will see, where their questions will be displayed and they answer them. This will over course only be on the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question).  
+This view is the primary view the app's users will see, where their questions will be displayed and they answer them. This will over course only be on the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question). Depending on the type of question, there will be a background picture or relevant picture/video above the answers.  
 ![question](https://i.imgur.com/5CB4aTE.png)  
 
 ### RightWrong View  
 This view is in the popup that appears after a user answers a question and will display either that they were correct or wrong. The view originates from the [Question Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#question).  
-![rightwrong](https://i.imgur.com/xXK4uyp.png)  
+![rightwrong](https://i.imgur.com/uiqSS1z.png)  
 
 ### Score View  
-This view displays a user's final score once they have gotten a certain number of questions wrong or answered the max allowed. This view is in the [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover).  
+This view displays a user's final score once they have gotten a certain number of questions wrong or answered the max allowed. The text will say "You got the High Score!" when appropriate. This view is in the [Game Over Screen](https://github.com/SCCapstone/teamMuseumKiosk/wiki/Design#gameover).  
 ![score](https://i.imgur.com/6Gce7i5.png)  
 
 ### Stats View  
