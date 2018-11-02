@@ -1,3 +1,7 @@
+October 31, 2018
+* Met with team to discuss the Proof of Concept milestone and begin assigning issues. We decided to try to stay with one week sprints for now. 
+* Phoebe and I are working on the front end development. 
+
 October 28, 2018
 * Completed Milestone 9: Pulled repo, pushed commits, and resolved merge conflict. 
 
