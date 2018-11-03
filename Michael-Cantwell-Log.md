@@ -2,6 +2,9 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+11/3
+- Pushed own branch with implimentation of strike system
+
 10/29
 - Bi-weekly meeting with Prof Vidal
 
