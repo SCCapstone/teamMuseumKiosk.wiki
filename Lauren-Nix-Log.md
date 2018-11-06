@@ -1,3 +1,9 @@
+November 6, 2018
+* Worked on the design of the Admin Screen for the Proof of Concept Milestone. 
+
+November 2, 2018
+* Met with Phoebe to discuss our design ideas and start creating mockups for the updated design to implement.
+
 October 31, 2018
 * Met with team to discuss the Proof of Concept milestone and begin assigning issues. We decided to try to stay with one week sprints for now. 
 * Phoebe and I are working on the front end development. 
