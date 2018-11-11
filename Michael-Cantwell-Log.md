@@ -2,6 +2,12 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+11/7 
+- Finished adding instructions to set up dev environment for program in README
+
+11/6
+- Started adding information to README 
+
 11/3
 - Pushed own branch with implimentation of strike system
 
