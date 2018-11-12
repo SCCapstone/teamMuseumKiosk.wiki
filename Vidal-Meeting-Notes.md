@@ -1,3 +1,14 @@
+### Nov 12, 2018
+Did not attend.
+- Jacob Cox [@jcox94](https://github.com/jcox94)
+- Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
+
+Read about https://gradle.org/ Consider creating a settings.gradle file and using it to compile your code. For next semester.
+
+I added [#47](../issues/47) 
+
+Demo: Login screen comes up. Asks the user multiple choice questions. User can answer. Check answers. 👍 
+
 ### Oct 29, 2018
 
 Chose style guide.
