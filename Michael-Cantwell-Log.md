@@ -2,6 +2,10 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+11/12 
+- Fixed some wording on README
+- Bi-weekly meeting with Prof Vidal
+
 11/7 
 - Finished adding instructions to set up dev environment for program in README
 
