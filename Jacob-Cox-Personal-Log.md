@@ -1,3 +1,6 @@
+11/09-11/11
+* Completed most of email collection system. Need to implement email format verification. 
+
 10/28
 * Completed milestone 9
 
