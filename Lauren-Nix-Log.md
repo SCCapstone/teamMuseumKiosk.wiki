@@ -1,3 +1,6 @@
+November 16, 2018
+* Continued to work on design and implementation of the Admin and Start Screens.
+
 November 6, 2018
 * Worked on the design of the Admin Screen for the Proof of Concept Milestone. 
 
