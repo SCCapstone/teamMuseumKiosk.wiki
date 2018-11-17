@@ -1,3 +1,7 @@
+November 17, 2018
+* Added current versions of the Start and Admin screens to the repo.
+* The screen designs and implementations will be ongoing. 
+
 November 16, 2018
 * Continued to work on design and implementation of the Admin and Start Screens.
 
