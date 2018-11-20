@@ -2,6 +2,9 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+11/14
+- Added check for traits of a proper email address format
+
 11/12 
 - Fixed some wording on README
 - Bi-weekly meeting with Prof Vidal
