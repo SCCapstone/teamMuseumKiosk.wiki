@@ -1,3 +1,9 @@
+10/30:
+* Updated README and added my research project to the main repository to work as a basis for our project
+
+10/28:
+* Added styleguide to repository
+
 10/18:
 * Worked on UML diagrams for architecture of project
 
