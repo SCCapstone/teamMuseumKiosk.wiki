@@ -1,3 +1,9 @@
+11/14:
+* Met with team to disseminate work for the Proof-of-Concept milestone
+
+11/12:
+* Meeting with Vidal
+
 10/30:
 * Updated README and added my research project to the main repository to work as a basis for our project
 
