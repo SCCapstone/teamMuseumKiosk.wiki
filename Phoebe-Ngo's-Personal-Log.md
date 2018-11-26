@@ -1,14 +1,14 @@
 11/25:
 * Worked on experimenting with application resolution, and adding GUI screens for questions and popup screens
 
-11/14:
-* Met with team to disseminate work for the Proof-of-Concept milestone
-
 11/12:
 * Meeting with Vidal
 
 11/2:
 * Met with Lauren to discuss design ideas and to create mockups for the updated design to implement.
+
+10/31:
+* Met with team to disseminate work for the Proof-of-Concept milestone
 
 10/30:
 * Updated README and added my research project to the main repository to work as a basis for our project
