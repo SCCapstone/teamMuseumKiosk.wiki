@@ -2,6 +2,15 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+11/30
+- Revisited Gradle integration
+
+11/26
+- Attempted to integrate Gradle into project, failed
+
+11/19
+- Finished and merged email check portion 
+
 11/14
 - Added check for traits of a proper email address format
 
