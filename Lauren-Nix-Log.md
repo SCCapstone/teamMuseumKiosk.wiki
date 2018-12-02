@@ -1,3 +1,6 @@
+December 2, 2018
+* Cleaned up the Admin page for our upcoming demo and presentation. 
+
 November 17, 2018
 * Added current versions of the Start and Admin screens to the repo.
 * The screen designs and implementations will be ongoing. 
@@ -22,11 +25,9 @@ October 26, 2018
 * Met with some members of the team to discuss Milestone 9 and our meeting with the client. 
 * Met with client at the State Museum to discuss the application's design and layout. They had great feedback and will provide us with the museum's Marketing Style Guide. 
 
-
 October 16, 2018
 * Showed Personal Project to 490 TA for approval. 
 * [Personal Project](https://github.com/SCCapstone/m3-lcarrnix) for Milestone 3: Research. 
-
 
 October 15, 2018
 * Met as group with Dr. Vidal for bi-weekly meeting.
@@ -37,7 +38,6 @@ October 14, 2018
 * Finished application for Milestone 3 - The Office Trivia Game 
 * Worked on requirements for Milestone 7
 * Added detail to requirements wiki page and created issues for Proof of Concept milestone. 
-
 
 October 12, 2018
 * Worked on Milestone 3 application
@@ -58,7 +58,6 @@ September 19, 2018
 September 17, 2018
 * Had first team meeting with Professor Vidal. We discussed Android development and resources, meeting with our client, and the timeline of the semester. 
 * Began researching Android development. 
-
 
 September 13, 2018 
 * Because of the hurricane, we pushed back meeting with our client, Mr. Beermann from the museum until further notice. We also requested an extension on Milestone 4. 
