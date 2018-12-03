@@ -1,3 +1,9 @@
+### Dec 3, 2018
+
+Demo: Seems to do everything except show images and load from file.
+
+Looks good otherwise. 
+
 ### Nov 12, 2018
 Did not attend.
 - Jacob Cox [@jcox94](https://github.com/jcox94)
