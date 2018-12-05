@@ -2,8 +2,14 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+12/5
+- Met with team to resolve nick's github issues, finalize project for proof of concept, and work on presentation/demo
+
+12/3
+- Met with Vidal
+
 11/30
-- Revisited Gradle integration
+- Revisited Gradle integration, failed, see mike-gradle branch for further work
 
 11/26
 - Attempted to integrate Gradle into project, failed
