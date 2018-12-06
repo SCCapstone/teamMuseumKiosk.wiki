@@ -1,3 +1,9 @@
+12/6 worked on the presentation for the demo
+
+12/5 added a way for the admin to add pictures and questions
+
+11/26 added advertisement pictures to the start page
+
 10/14 researched and made a simple program using javafx
  
 10/3 meet with team and decided on which platform to use
