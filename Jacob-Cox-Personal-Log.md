@@ -1,3 +1,9 @@
+12/07
+* Met with team to finalize presentation
+
+12/05
+* Met with team to discuss presentation and pushing final code to Github
+
 11/09-11/11
 * Completed most of email collection system. Need to implement email format verification. 
 
