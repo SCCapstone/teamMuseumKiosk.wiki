@@ -1,3 +1,6 @@
+December 7, 2018
+* Met with team to discuss Milestone 10 and Demo this Saturday.
+
 December 2, 2018
 * Cleaned up the Admin page for our upcoming demo and presentation. 
 
