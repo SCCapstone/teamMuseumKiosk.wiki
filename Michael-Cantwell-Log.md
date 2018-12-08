@@ -2,7 +2,10 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
-12/6
+12/8
+- Updated project with last minute changes and presented/demo-d to Vidal and other groups
+ 
+12/7
 - Met with team to attempt to merge nick's issues, however, nick did not show up, so we messaged Vidal for advice
 - Finalized presentation
 
