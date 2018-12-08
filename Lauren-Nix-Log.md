@@ -1,4 +1,11 @@
+December 8, 2018
+* Presented our project for Dr. Vidal and other teams. 
+
 December 7, 2018
+* Met with team to discuss pushing code for Milestone 10. 
+* Discussed the demo for our presentation.
+
+December 5, 2018
 * Met with team to discuss Milestone 10 and Demo this Saturday.
 
 December 2, 2018
