@@ -14,6 +14,9 @@
 * Met with team to discuss plan for Proof of Concept presentation
 * Helped Nick create new branch with his code
 
+12/4:
+* Moved team task management into Asana, to help our team keep better track of deadlines and current issues for the project
+
 12/3:
 * Met with Vidal and team for biweekly meeting
 * Demoed our proof of concept, needed to still upload pictures to questions and add functionality to add new questions to quiz
