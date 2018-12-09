@@ -1,5 +1,23 @@
+12/7:
+* Worked with team to add last bit of functionality of adding new questions and advertisements to the application
+* Reviewed overall code to ensure readiness for presentation
+* Made a release for Proof of Concept
+
+12/6:
+* Implemented function to allow pictures to be shown with questions
+* Cleaned up code
+
+12/5:
+* Met with team to discuss plan for Proof of Concept presentation
+* Helped Nick create new branch with his code
+
+12/3:
+* Met with Vidal and team for biweekly meeting
+* Demoed our proof of concept, needed to still upload pictures to questions and add functionality to add new questions to quiz
+
 11/25:
 * Worked on experimenting with application resolution, and adding GUI screens for questions and popup screens
+* Added abstract class for similar methods for admin pages
 
 11/12:
 * Meeting with Vidal
