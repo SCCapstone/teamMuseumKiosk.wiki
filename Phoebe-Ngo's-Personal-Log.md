@@ -1,3 +1,6 @@
+12/8:
+* Presented project to Vidal
+
 12/7:
 * Worked with team to add last bit of functionality of adding new questions and advertisements to the application
 * Reviewed overall code to ensure readiness for presentation
