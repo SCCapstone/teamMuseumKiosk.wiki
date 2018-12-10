@@ -2,6 +2,9 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 
 [Personal Repo Link](https://github.com/SCCapstone/m3-macsc97)
 
+12/10
+- Updated release page to include instructions on running properly
+
 12/8
 - Updated project with last minute changes and presented/demo-d to Vidal and other groups
  
