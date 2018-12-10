@@ -6,6 +6,7 @@ Michael Cantwell Capstone Project Personal Log Fall 2018
 - Updated release page to include instructions on running properly
 
 12/8
+- Completed all team member reviews, including myself 
 - Updated project with last minute changes and presented/demo-d to Vidal and other groups
  
 12/7
