@@ -1,7 +1,7 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
 1/28 
-- Met with team to discuss upcoming milestone and meeting with Vidal
+- Met with team(minus nick) to discuss upcoming milestone and meeting with Vidal
 
 ===== FALL SEMESTER =====
 
