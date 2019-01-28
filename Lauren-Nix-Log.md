@@ -1,3 +1,7 @@
+January 29, 2019
+* Met with team to discuss this semester and milestones 12 and 13. 
+* I am assigned with working on the UI design and helping create tests if needed. 
+
 December 8, 2018
 * Presented our project for Dr. Vidal and other teams. 
 
