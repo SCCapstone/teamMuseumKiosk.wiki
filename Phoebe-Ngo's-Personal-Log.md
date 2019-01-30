@@ -4,6 +4,9 @@
 1/28/19:
 * Met with team to discuss goals for milestone 12 & 13
 
+1/17/19:
+* Emailed Mr. Beermann to obtain additional trivia questions.
+
 12/8/18:
 * Presented project to Vidal
 
