@@ -1,3 +1,5 @@
+1/30 brain storming ideas for the question diffculty
+
 12/6 worked on the presentation for the demo
 
 12/5 added a way for the admin to add pictures and questions
