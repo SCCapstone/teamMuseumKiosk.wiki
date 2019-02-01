@@ -1,5 +1,11 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+1/31
+- Updated local files to use gradle
+
+1/30
+- Added highscore tracking, reworked how/when emails were stored, EmailList now contains multiple fields 
+
 1/28 
 - Met with team(minus nick) to discuss upcoming milestone and meeting with Vidal
 
