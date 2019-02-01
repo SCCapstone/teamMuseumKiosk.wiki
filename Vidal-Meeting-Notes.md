@@ -1,3 +1,11 @@
+### Feb 1, 2019
+
+Look into [TestFX/TestFX: Simple and clean testing for JavaFX.](https://github.com/TestFX/TestFX)
+
+For next meeting:
+- Add Beta Issues 
+- demo
+
 ### Dec 3, 2018
 
 Demo: Seems to do everything except show images and load from file.
