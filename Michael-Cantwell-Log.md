@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+2/3
+- Made sure unit and behavior tests worked, tweaked README for clarity, closed issue, should be good for Testing milestone now
+
 1/31
 - Updated local files to use gradle
 
