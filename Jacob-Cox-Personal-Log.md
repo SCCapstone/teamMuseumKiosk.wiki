@@ -1,3 +1,12 @@
+02/02
+* Added first behavior test for application
+
+01/31
+* Began looking into Testfx for behavior testing
+
+01/28
+* Had a team meeting about milestone 12 and 13
+
 12/07
 * Met with team to finalize presentation
 
