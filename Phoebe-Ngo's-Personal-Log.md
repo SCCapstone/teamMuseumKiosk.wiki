@@ -1,3 +1,11 @@
+2/11/19:
+* Worked on UI for start screen
+
+2/11/19: 
+* Emailed Mr. Beermann about meeting to touch base
+* Worked on UI for start screen
+* Made test results export to HTML
+
 1/29/19:
 * Added unit test for Question class
 
