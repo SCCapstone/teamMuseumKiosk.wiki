@@ -1,3 +1,7 @@
+February 13, 2019
+* Met with Phoebe to debug and discuss UI design.
+* Worked on UI design for Admin page. 
+
 January 29, 2019
 * Met with team to discuss this semester and milestones 12 and 13. 
 * I am assigned with working on the UI design and helping create tests if needed. 
