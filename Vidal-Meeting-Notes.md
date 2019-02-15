@@ -1,3 +1,32 @@
+### Feb 15, 2019
+Did not attend:
+- Jacob Cox [@jcox94](https://github.com/jcox94)
+- Phoebe Ngo [@phoebeanh](https://github.com/phoebeanh)
+- Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
+
+No demo.
+
+TODO:
+- [ ] Explain (in the Issues themselved): UI issues more: what Updates will be done
+- [ ] Explain: user can add new questions from Adming UI, or edit .csv file
+
+Add Animations and other things to make it fun to use, especially for RC1.
+
+Beta Issues approved:
+
+[#72 Update UI for Main Page](../issues/72)  
+[#71 Update UI designs for end page](../issues/71)  
+[#69 Update UI Design for Questions page](../issues/69)  
+[#67 Set up high score display](../issues/67)  
+[#66 Implement question difficulty score](../issues/66)  
+[#52 UI design for Admin page](../issues/52)  
+[#37 Add audio and video capabilities to questions](../issues/37)  
+[#23 Design and implement idle screen](../issues/23)  
+[#17 System can display advertisements uploaded by client](../issues/17)  
+
+For next meeting:
+- demo
+
 ### Feb 1, 2019
 
 Look into [TestFX/TestFX: Simple and clean testing for JavaFX.](https://github.com/TestFX/TestFX)
