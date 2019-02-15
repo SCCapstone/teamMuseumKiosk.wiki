@@ -1,5 +1,9 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+2/14
+- Merged highscore branch with master without conflicts
+- Added ability to sort high scores by time (month, week, day)
+
 2/7
 - Finished building the actual Highscore entity for the most part, still need to add ability to be sorted by time
 
