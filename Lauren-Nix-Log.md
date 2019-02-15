@@ -1,3 +1,6 @@
+February 15, 2019
+* Worked on UI design for Admin Edit and Admin Update pages. 
+
 February 13, 2019
 * Met with Phoebe to debug and discuss UI design.
 * Worked on UI design for Admin page. 
