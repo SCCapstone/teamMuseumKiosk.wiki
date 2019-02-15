@@ -1,3 +1,6 @@
+02/12
+* Began working on issue 37(audio and video capabilities)
+
 02/02
 * Added first behavior test for application
 
