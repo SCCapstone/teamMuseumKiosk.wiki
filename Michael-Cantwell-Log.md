@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+2/15
+- Meetings w/ Vidal
+
 2/14
 - Merged highscore branch with master without conflicts
 - Added ability to sort high scores by time (month, week, day)
