@@ -1,3 +1,6 @@
+February 19, 2019 
+* Met with team to discuss upcoming Beta Release Milestone.
+
 February 15, 2019
 * Worked on UI design for Admin Edit and Admin Update pages. 
 
