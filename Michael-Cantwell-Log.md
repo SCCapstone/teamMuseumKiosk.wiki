@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+2/21 
+- Met with client to show progress, they were happy, got feedback, timeline on resources
+
 2/15
 - Meetings w/ Vidal
 
