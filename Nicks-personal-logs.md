@@ -1,3 +1,5 @@
+2/25 added difficulty to the questions
+
 1/30 brain storming ideas for the question diffculty
 
 12/6 worked on the presentation for the demo
