@@ -1,3 +1,7 @@
+February 27, 2019
+* Worked on admin pages, start screen, and splash screens.
+* Discussed styling with Phoebe. 
+
 February 19, 2019 
 * Met with team to discuss upcoming Beta Release Milestone.
 
