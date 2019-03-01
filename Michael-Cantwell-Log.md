@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+3/1
+- Meetings w/ Vidal
+
 2/28
 - Stayed up late to add display of the highscore board to the endscreen
 
