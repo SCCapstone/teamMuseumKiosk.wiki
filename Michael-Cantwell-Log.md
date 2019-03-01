@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+2/28
+- Stayed up late to add display of the highscore board to the endscreen
+
 2/21 
 - Met with client to show progress, they were happy, got feedback, timeline on resources
 
