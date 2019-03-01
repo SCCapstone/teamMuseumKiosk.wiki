@@ -1,3 +1,15 @@
+### Mar 1, 2019
+- Jacob Cox [@jcox94](https://github.com/jcox94)
+- Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
+
+Met with client, wants:
+- splash screen with advertisements
+- admin screen with login/password
+- delete questions
+
+Beta features implemented 👍 
+
+
 ### Feb 15, 2019
 Did not attend:
 - Jacob Cox [@jcox94](https://github.com/jcox94)
