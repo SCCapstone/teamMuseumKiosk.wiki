@@ -1,3 +1,6 @@
+March 3, 2019
+* Worked on displaying advertisements for RC1. 
+
 February 27, 2019
 * Worked on admin pages, start screen, and splash screens.
 * Discussed styling with Phoebe. 
