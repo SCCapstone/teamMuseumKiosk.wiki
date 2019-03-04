@@ -1,6 +1,10 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+3/4
+- After realizing no Beta release was ever actually uploaded, created .exe and uploaded
+
 3/1
+- Moved highscore board in attempt to make it more viewable
 - Meetings w/ Vidal
 
 2/28
