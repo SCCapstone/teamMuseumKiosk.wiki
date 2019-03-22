@@ -1,4 +1,5 @@
 ### Mar 22, 2019
+Did not attend:
 - Phoebe Ngo [@phoebeanh](https://github.com/phoebeanh)
 - Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
 
@@ -12,6 +13,7 @@ For next meeting:
 
 
 ### Mar 1, 2019
+Did not attend:
 - Jacob Cox [@jcox94](https://github.com/jcox94)
 - Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
 
