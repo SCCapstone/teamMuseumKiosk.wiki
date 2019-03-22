@@ -1,3 +1,6 @@
+03/20
+* working on issue 90, 91, and 87
+
 02/12
 * Began working on issue 37(audio and video capabilities)
 
