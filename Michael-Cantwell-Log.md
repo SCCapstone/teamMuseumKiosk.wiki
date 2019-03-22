@@ -1,5 +1,11 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+3/22
+- Meeting with Vidal
+
+3/11-15
+- Spring Break
+
 3/4
 - After realizing no Beta release was ever actually uploaded, created .exe and uploaded
 
