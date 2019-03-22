@@ -1,3 +1,16 @@
+### Mar 22, 2019
+- Phoebe Ngo [@phoebeanh](https://github.com/phoebeanh)
+- Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
+
+Todo:
+- Move all open Issues to RC1
+- Add "bonus" feature to RC1 (maybe improvements on question editor)
+- Once you have all your RC1 issues set, then @-mention me so I can approve them.
+
+For next meeting:
+- demo
+
+
 ### Mar 1, 2019
 - Jacob Cox [@jcox94](https://github.com/jcox94)
 - Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
