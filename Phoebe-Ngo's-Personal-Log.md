@@ -1,3 +1,15 @@
+3/1/19:
+* Fixed audio URL call, updated build.gradle to include main.manifest
+
+2/28/19:
+* Cleanup of question, admin, popup, splash, and start screen UI
+
+2/15/19:
+* Edited start screen
+
+2/14/19:
+* Created splash/idle screen, updated AdminUpdateScreen to better fit computer screens
+
 2/11/19:
 * Worked on UI for start screen
 
