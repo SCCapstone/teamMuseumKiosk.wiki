@@ -1,3 +1,6 @@
+3/27/19:
+* Edited UI
+
 3/1/19:
 * Fixed audio URL call, updated build.gradle to include main.manifest
 
