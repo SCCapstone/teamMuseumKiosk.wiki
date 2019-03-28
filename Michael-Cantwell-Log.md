@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+3/28
+- Met with team, discussed and added issues, submitted for approval
+
 3/22
 - Meeting with Vidal
 
