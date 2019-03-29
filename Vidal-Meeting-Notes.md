@@ -1,4 +1,30 @@
+### Mar 29, 2019
+
+RC1 Issues approved:
+
+[#102 Create Edit and Delete Question options for Admin](../issues/102)  
+[#100 Add Question window needs to check for empty input](../issues/100)  
+[#99 Question editor improvement](../issues/99)  
+[#95 Add splash screen advertisements](../issues/95)  
+[#94 Replaces textboxes with dropdowns on question editor](../issues/94)  
+[#93 Play Again? but user cannot say Yes](../issues/93)  
+[#92 No high scores screen](../issues/92)  
+[#91 Email check is too restrictive](../issues/91)  
+[#90 New questions added do not show in quiz](../issues/90)  
+[#89 Provide feedback after user submits question. Add Cancel button.](../issues/89)  
+[#88 Setup tab key focus](../issues/88)  
+[#87 No popup windows. Use only one window.](../issues/87)  
+[#86 Show user error message when csv file is not there](../issues/86)  
+[#84 Create UI scroll feature of current high scores](../issues/84)  
+[#83 Add "slideshow" feature of advertisements as background elements to the Splash screen](../issues/83)  
+[#81 Create more "visually loud" UI elements to represent strike system](../issues/81)  
+[#80 Create admin login screen before entering admin menu pages](../issues/80)  
+[#37 Add audio and video capabilities to questions](../issues/37)  
+[#23 Design and implement splash screen](../issues/23)  
+
+
 ### Mar 22, 2019
+
 Did not attend:
 - Phoebe Ngo [@phoebeanh](https://github.com/phoebeanh)
 - Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
