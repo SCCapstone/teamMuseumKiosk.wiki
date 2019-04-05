@@ -1,5 +1,11 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+4/4
+- Continued work on bugs and reworked highscore calculation system again
+
+4/2
+- Met with team for code-a-thon, hashed out a lot of bugs and issues
+
 3/28
 - Met with team, discussed and added issues, submitted for approval
 
