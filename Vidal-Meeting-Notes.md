@@ -1,3 +1,13 @@
+### Apr 5, 2019
+- Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
+
+
+Demo:
+- advertisements
+- admin can add questions with images
+- working on video
+
+
 ### Mar 29, 2019
 
 RC1 Issues approved:
