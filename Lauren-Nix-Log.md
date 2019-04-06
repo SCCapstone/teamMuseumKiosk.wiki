@@ -1,3 +1,15 @@
+April 3-6, 2019
+* Worked on edit/delete question option for admin. 
+
+April 2, 2019
+* Met with team to work on issues for the RC1 milestone.
+* Worked on Admin login page.  
+* Worked on the edit/delete question option for admin. 
+
+March 26, 2019
+* Met with team to discuss next milestone. 
+* Worked on UI for Admin pages
+
 March 3, 2019
 * Worked on displaying advertisements for RC1. 
 
