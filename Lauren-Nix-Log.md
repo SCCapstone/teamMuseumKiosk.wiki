@@ -1,3 +1,6 @@
+April 15, 2019
+* Worked on bug fixes from RC1.
+
 April 12, 2019 
 * Met with Mike to find bugs on cognito form team for the Quality Assurance milestone. 
 * Found 2 bugs. 
