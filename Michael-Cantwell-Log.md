@@ -1,5 +1,14 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+4/13
+- Fixed several bugs reported by Vidal
+
+4/8 
+- Spent the day fixing various issues that are only present in an executable version of the app, submitted a pieced together version of the app (no scrolling ads, video removed)
+
+4/7
+- Went to create .exe for RC1 release, turning it into an executable broke several features of the app, submitted a broken version
+
 4/4
 - Continued work on bugs and reworked highscore calculation system again
 
