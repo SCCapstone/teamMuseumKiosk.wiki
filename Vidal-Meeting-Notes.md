@@ -1,3 +1,11 @@
+### Apr 19, 2019
+- Jacob Cox [@jcox94](https://github.com/jcox94)
+- Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
+- Nicholas Gause [@nickgause](https://github.com/nickgause)
+
+
+Working on fixing open Issues.
+
 ### Apr 5, 2019
 - Lauren Nix [@lcarrnix](https://github.com/lcarrnix)
 
