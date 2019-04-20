@@ -1,3 +1,6 @@
+April 20, 2019
+* Organized QA issues.
+
 April 15, 2019
 * Worked on bug fixes from RC1.
 
