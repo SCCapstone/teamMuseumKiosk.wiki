@@ -1,5 +1,16 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+4/21
+- finished rebuild of difficulty system, added random chance to get harder on correct, goes down when wrong, chooses random question of the appropriate difficulty instead of same one every time, difficulty range changed to 1-3 due to how the museum sent their questions
+
+4/20
+- attempted to build a file structure, failed
+- began rebuild of difficulty system
+- discovered the improperly formatted additional questions and began to format 
+
+4/18
+- tested cognito forms app, submitted several bugs relating mostly to address and currency forms
+
 4/13
 - Fixed several bugs reported by Vidal
 
