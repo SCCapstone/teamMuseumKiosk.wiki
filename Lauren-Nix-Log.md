@@ -1,3 +1,6 @@
+April 22, 2019
+* Worked on bug fixes and video for milestone.
+
 April 20, 2019
 * Organized QA issues.
 
