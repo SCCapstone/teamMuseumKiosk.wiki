@@ -1,5 +1,8 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+4/22
+- met with team to work on project together, found more bugs, solved issues relating to question adder, editor, and deleter
+
 4/21
 - finished rebuild of difficulty system, added random chance to get harder on correct, goes down when wrong, chooses random question of the appropriate difficulty instead of same one every time, difficulty range changed to 1-3 due to how the museum sent their questions
 
