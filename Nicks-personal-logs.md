@@ -1,6 +1,8 @@
+2/26-4/24 added a keyboard, slideshow for advertisements,added picture capabilities for questions.
+
 2/25 added difficulty to the questions
 
-1/30 brain storming ideas for the question diffculty
+1/30 brain storming ideas for the question difficulty
 
 12/6 worked on the presentation for the demo
 
