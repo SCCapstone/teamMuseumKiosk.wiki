@@ -1,3 +1,12 @@
+04/24
+* Added reading of advertisements from outside of JAR
+
+04/18
+* Added functionality for setting number of strikes
+
+04/06
+* Worked on email check and videos
+
 03/20
 * working on issue 90, 91, and 87
 
