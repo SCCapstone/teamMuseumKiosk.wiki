@@ -2,6 +2,7 @@ Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
 4/23
 - Added a max questions functionality to admin page and it's enforcement to actual questions
+- Added capability to set which set of highscores will be shown in admin screen
 
 4/22
 - met with team to work on project together, found more bugs, solved issues relating to question adder, editor, and deleter
