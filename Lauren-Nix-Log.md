@@ -1,5 +1,8 @@
+April 24, 2019
+* Recorded video demo for milestone.
+
 April 22, 2019
-* Worked on bug fixes and video for milestone.
+* Worked on bug fixes.
 
 April 20, 2019
 * Organized QA issues.
