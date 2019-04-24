@@ -1,3 +1,16 @@
+4/20/19-4/23/19:
+* Created website for project
+* Added tutorial video, how to use section, why to use section, and about the team sections
+
+4/5/19:
+* Close issues #83, #93, #113, and #110
+
+4/4/19:
+* Fixed bugs in issue #104
+
+4/2/19:
+* Added time out feature for pages that have been idle
+
 3/27/19:
 * Edited UI
 
