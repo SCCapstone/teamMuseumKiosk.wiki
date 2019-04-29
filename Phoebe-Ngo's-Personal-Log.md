@@ -1,4 +1,18 @@
-4/20/19-4/23/19:
+4/28/19:
+* fixed issue #123. close #123. Also changed strike x-mark to blue to fit theme better
+
+4/27/19:
+* made setting high score code a little easier to read
+
+4/26/19:
+* worked on issue #81 and #159
+* Closed issues #161 and #165
+
+4/25/19:
+* got rid of some duplicate code from changing scenes, and added strike image
+* fixed issue #157
+
+4/20/19-4/24/19:
 * Created website for project
 * Added tutorial video, how to use section, why to use section, and about the team sections
 
