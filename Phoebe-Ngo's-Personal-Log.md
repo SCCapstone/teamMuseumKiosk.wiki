@@ -1,5 +1,9 @@
+4/29/19:
+* Added tests to QuestionController and EndController.
+
 4/28/19:
 * fixed issue #123. close #123. Also changed strike x-mark to blue to fit theme better
+* Added User class test
 
 4/27/19:
 * made setting high score code a little easier to read
