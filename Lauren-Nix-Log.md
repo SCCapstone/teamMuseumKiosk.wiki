@@ -1,3 +1,10 @@
+April 29, 2019
+* Finished admin user username/password and delete advertisements options.
+* Wrote tests and fixed bugs for last milestone.
+
+April 28, 2019
+* Worked on feature for admin users to change the username/password.
+
 April 24, 2019
 * Recorded video demo for milestone.
 
