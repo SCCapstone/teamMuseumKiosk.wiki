@@ -1,5 +1,13 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+4/29
+- Finished last few bugs and issues
+- packaged files up into an exe and submitted
+
+4/26
+- met with Phoebe and Lauren, worked on a lot of bug fixes and improvements
+- other work happened between here and 4/23, didnt keep track
+
 4/23
 - Added a max questions functionality to admin page and it's enforcement to actual questions
 - Added capability to set which set of highscores will be shown in admin screen
