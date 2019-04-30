@@ -1,5 +1,5 @@
 April 30, 2019
-* Presented final demo for project with team.
+* Presented final demo of project with team.
 
 April 29, 2019
 * Finished admin user username/password and delete advertisements options.
