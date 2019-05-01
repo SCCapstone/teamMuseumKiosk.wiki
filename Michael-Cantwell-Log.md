@@ -1,5 +1,11 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+5/1
+- peer evaluations
+
+4/30
+- demo
+
 4/29
 - Finished last few bugs and issues
 - packaged files up into an exe and submitted
