@@ -1,5 +1,9 @@
 Michael Cantwell Capstone Project Personal Log Fall 2018 - Spring 2019
 
+5/8
+- Met with Client for final demo, hand off of software
+- Made repo public in case client needs a new copy in the future
+
 5/1
 - peer evaluations
 
